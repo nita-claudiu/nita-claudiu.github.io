@@ -15,9 +15,9 @@ permalink: /achievements/
       {% if achievement.custom_html %}
         {{ achievement.custom_html }}
       {% else %}
-        {% if achievement.place == 1 %}<span class="achievement-medal" role="img" aria-label="1st place">🥇</span>
-        {% elsif achievement.place == 2 %}<span class="achievement-medal" role="img" aria-label="2nd place">🥈</span>
-        {% elsif achievement.place == 3 %}<span class="achievement-medal" role="img" aria-label="3rd place">🥉</span>{% endif %}
+        {% if achievement.medal == "gold" or achievement.place == 1 %}<span class="achievement-medal" role="img" aria-label="Gold medal">🥇</span>
+        {% elsif achievement.medal == "silver" or achievement.place == 2 %}<span class="achievement-medal" role="img" aria-label="Silver medal">🥈</span>
+        {% elsif achievement.medal == "bronze" or achievement.place == 3 %}<span class="achievement-medal" role="img" aria-label="Bronze medal">🥉</span>{% endif %}
         {% if achievement.title %}<span>{{ achievement.title | escape }}</span>{% endif %}
         {% if achievement.description %}<p>{{ achievement.description | escape }}</p>{% endif %}
         {% if achievement.date %}<time>{{ achievement.date | escape }}</time>{% endif %}

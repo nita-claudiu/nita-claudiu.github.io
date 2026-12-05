@@ -1,5 +1,5 @@
 # Add achievements here. Only title is required. The page currently displays them under 2026.
-# Optional fields: place (1-3 shows a medal), date, description, class, custom_html.
+# Optional fields: place (1-3 picks a medal automatically), medal (gold/silver/bronze override), date, description, class, custom_html.
 # Example basic entry:
 #  - title: Competition name
 #    place: 1
@@ -19,4 +19,7 @@
 - title: Participated in the Bitdefender Cybersecurity Grand Prix finals
 - title: 6th place in Algolymp CTF qualifiers; qualified for finals
   place: 6
+- title: 4th place at Algolymp CTF Finals
+  place: 4
+  medal: gold
 - title: Participation in the national Cybersecutity team selection trials
